@@ -1,1 +1,1 @@
-Welcome to the homepage wiki!
+Ryu (リュウ(隆) Ryū?, "Prosperous", "Plentiful", "Abundant") is the main protagonist of the Street Fighter series, first appearing in the original Street Fighter. He is an experienced martial artist, highly focused on his training, aiming to become the strongest he can.
